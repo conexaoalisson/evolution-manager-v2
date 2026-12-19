@@ -1721,6 +1721,10 @@
       },
       "callerId": {
         "label": "Caller ID (optional)"
+      },
+      "inboundTarget": {
+        "label": "Inbound call destination",
+        "description": "PBX extension, queue or number that rings when someone calls this WhatsApp. Empty = the extension itself."
       }
     },
     "button": {

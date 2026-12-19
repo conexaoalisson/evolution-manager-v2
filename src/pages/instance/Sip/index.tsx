@@ -26,6 +26,7 @@ const formSchema = z.object({
   domain: z.string(),
   codec: z.enum(["g711u", "g711a"]),
   callerId: z.string(),
+  inboundTarget: z.string(),
 });
 
 type FormSchemaType = z.infer<typeof formSchema>;
@@ -52,6 +53,7 @@ function Sip() {
       domain: "",
       codec: "g711u",
       callerId: "",
+      inboundTarget: "",
     },
   });
 
@@ -67,6 +69,7 @@ function Sip() {
         domain: sip.domain ?? "",
         codec: sip.codec,
         callerId: sip.callerId ?? "",
+        inboundTarget: sip.inboundTarget ?? "",
       });
     }
   }, [sip]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -86,6 +89,7 @@ function Sip() {
       if (data.password) payload.password = data.password;
       if (data.domain) payload.domain = data.domain;
       if (data.callerId) payload.callerId = data.callerId;
+      if (data.inboundTarget) payload.inboundTarget = data.inboundTarget;
 
       await saveSip({ instanceName: instance.name, token: instance.token, data: payload as any });
       toast.success(t("sip.toast.success"));
@@ -160,6 +164,12 @@ function Sip() {
               <FormInput name="callerId" label={t("sip.form.callerId.label")}>
                 <Input />
               </FormInput>
+            </div>
+            <div className="grid gap-4 sm:grid-cols-2 md:gap-8">
+              <FormInput name="inboundTarget" label={t("sip.form.inboundTarget.label")}>
+                <Input placeholder="1000" />
+              </FormInput>
+              <p className="self-end pb-2 text-sm text-muted-foreground">{t("sip.form.inboundTarget.description")}</p>
             </div>
             <div className="flex justify-end gap-2 px-4 pt-6">
               {sip && (

@@ -14,6 +14,7 @@ export interface SipConfig {
   domain?: string | null;
   codec: "g711u" | "g711a";
   callerId?: string | null;
+  inboundTarget?: string | null;
 }
 
 interface IParams {

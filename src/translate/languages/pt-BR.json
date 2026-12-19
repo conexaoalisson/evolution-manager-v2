@@ -1722,6 +1722,10 @@
       },
       "callerId": {
         "label": "Identificador de chamada (opcional)"
+      },
+      "inboundTarget": {
+        "label": "Destino das chamadas recebidas",
+        "description": "Ramal, fila ou número do PABX que toca quando alguém liga para este WhatsApp. Vazio = o próprio ramal."
       }
     },
     "button": {
