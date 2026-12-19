@@ -176,7 +176,8 @@
     "flowise": "Flowise",
     "documentation": "Documentação",
     "postman": "Postman",
-    "discord": "Discord"
+    "discord": "Discord",
+    "sip": "Chamadas SIP"
   },
   "toast": {
     "instance": {
@@ -1684,5 +1685,49 @@
   "table": {
     "loading": "Carregando...",
     "noResults": "Nenhum resultado encontrado!"
+  },
+  "sip": {
+    "title": "Chamadas SIP",
+    "description": "Cadastre os dados do PABX desta instância para ligações SIP.",
+    "toast": {
+      "success": "SIP salvo com sucesso",
+      "error": "Erro ao salvar o SIP",
+      "removed": "SIP removido"
+    },
+    "form": {
+      "enabled": {
+        "label": "Ativo",
+        "description": "Ativar ou desativar as chamadas SIP desta instância"
+      },
+      "host": {
+        "label": "Servidor (host)"
+      },
+      "port": {
+        "label": "Porta"
+      },
+      "transport": {
+        "label": "Transporte"
+      },
+      "extension": {
+        "label": "Ramal (usuário)"
+      },
+      "password": {
+        "label": "Senha"
+      },
+      "domain": {
+        "label": "Domínio / realm (opcional)"
+      },
+      "codec": {
+        "label": "Codec"
+      },
+      "callerId": {
+        "label": "Identificador de chamada (opcional)"
+      }
+    },
+    "button": {
+      "save": "Salvar",
+      "saving": "Salvando...",
+      "remove": "Remover"
+    }
   }
 }

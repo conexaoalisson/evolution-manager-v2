@@ -7,6 +7,7 @@ import {
   IterationCcw,
   LayoutDashboard,
   MessageCircle,
+  Phone,
   Zap,
 } from "lucide-react";
 import { useMemo } from "react";
@@ -136,6 +137,7 @@ function InstanceSidebar() {
     () => [
       { id: "dashboard", title: t("sidebar.dashboard"), icon: LayoutDashboard, path: "dashboard" },
       { id: "chat", title: t("sidebar.chat"), icon: MessageCircle, path: "chat" },
+      { id: "sip", title: t("sidebar.sip"), icon: Phone, path: "sip" },
       {
         title: t("sidebar.configurations"),
         icon: Cog,

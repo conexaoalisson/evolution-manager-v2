@@ -18,6 +18,7 @@ import { Flowise } from "@/pages/instance/Flowise";
 import { N8n } from "@/pages/instance/N8n";
 import { Openai } from "@/pages/instance/Openai";
 import { Proxy } from "@/pages/instance/Proxy";
+import { Sip } from "@/pages/instance/Sip";
 import { Rabbitmq } from "@/pages/instance/Rabbitmq";
 import { Settings } from "@/pages/instance/Settings";
 import { Sqs } from "@/pages/instance/Sqs";
@@ -281,6 +282,16 @@ const router = createBrowserRouter([
       <ProtectedRoute feature="flowise">
         <InstanceLayout>
           <Flowise />
+        </InstanceLayout>
+      </ProtectedRoute>
+    ),
+  },
+  {
+    path: "/manager/instance/:instanceId/sip",
+    element: (
+      <ProtectedRoute feature="sip">
+        <InstanceLayout>
+          <Sip />
         </InstanceLayout>
       </ProtectedRoute>
     ),

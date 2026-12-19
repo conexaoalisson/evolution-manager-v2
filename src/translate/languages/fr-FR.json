@@ -175,7 +175,8 @@
     "flowise": "Flowise",
     "documentation": "Documentation",
     "postman": "Postman",
-    "discord": "Discord"
+    "discord": "Discord",
+    "sip": "SIP Calls"
   },
   "toast": {
     "instance": {
@@ -1683,5 +1684,49 @@
   "table": {
     "loading": "Chargement...",
     "noResults": "Aucun résultat trouvé !"
+  },
+  "sip": {
+    "title": "SIP Calls",
+    "description": "Register this instance's PBX details for SIP calls.",
+    "toast": {
+      "success": "SIP saved successfully",
+      "error": "Error saving SIP",
+      "removed": "SIP removed"
+    },
+    "form": {
+      "enabled": {
+        "label": "Enabled",
+        "description": "Enable or disable SIP calls for this instance"
+      },
+      "host": {
+        "label": "Server (host)"
+      },
+      "port": {
+        "label": "Port"
+      },
+      "transport": {
+        "label": "Transport"
+      },
+      "extension": {
+        "label": "Extension (user)"
+      },
+      "password": {
+        "label": "Password"
+      },
+      "domain": {
+        "label": "Domain / realm (optional)"
+      },
+      "codec": {
+        "label": "Codec"
+      },
+      "callerId": {
+        "label": "Caller ID (optional)"
+      }
+    },
+    "button": {
+      "save": "Save",
+      "saving": "Saving...",
+      "remove": "Remove"
+    }
   }
 }
